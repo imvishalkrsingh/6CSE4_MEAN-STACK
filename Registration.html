@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1>Parul University</h1>
+    <h2>Student Registration Form</h2>
+    <p>Department of Computer Science & Engineering</p>
+
+    <hr>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter full name" required>
+
+            <br><br>
+
+            <label for="enrollment">Enrollment Number:</label>
+            <input type="text" id="enrollment" name="enrollment"
+                   required>
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <br><br>
+
+            <label for="mobile">Mobile Number:</label>
+            <input type="tel" id="mobile" name="mobile"
+                   pattern="[0-9]{10}" maxlength="10" required>
+
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+
+            <br><br>
+
+            <label>Gender:</label>
+
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+
+            <br><br>
+
+            <label for="address">Address:</label><br>
+
+            <textarea id="address" name="address"
+                      rows="4" cols="40"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label for="branch">Branch:</label>
+
+            <select id="branch" name="branch" required>
+                <option value="">Select Branch</option>
+                <option value="CSE">CSE</option>
+                <option value="IT">IT</option>
+                <option value="ECE">ECE</option>
+                <option value="ME">Mechanical</option>
+            </select>
+
+            <br><br>
+
+            <label for="semester">Semester:</label>
+
+            <select id="semester" name="semester">
+                <option value="5">5th Semester</option>
+                <option value="6" selected>6th Semester</option>
+                <option value="7">7th Semester</option>
+                <option value="8">8th Semester</option>
+            </select>
+
+            <br><br>
+
+            <label for="division">Division:</label>
+            <input type="text" id="division" name="division"
+                   value="6CSE6" readonly>
+
+            <br><br>
+
+            <label>Technical Skills:</label><br>
+
+            <label>
+                <input type="checkbox" name="skills" value="HTML"> HTML
+            </label>
+
+            <label>
+                <input type="checkbox" name="skills" value="CSS"> CSS
+            </label>
+
+            <label>
+                <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+            </label>
+
+            <label>
+                <input type="checkbox" name="skills" value="Python"> Python
+            </label>
+
+            <label>
+                <input type="checkbox" name="skills" value="Java"> Java
+            </label>
+
+            <label>
+                <input type="checkbox" name="skills" value="SQL"> SQL
+            </label>
+
+            <br><br>
+
+            <label for="github">GitHub Profile:</label>
+            <input type="url" id="github" name="github"
+                   placeholder="https://github.com/username">
+
+            <br><br>
+
+            <label for="resume">Upload Resume:</label>
+            <input type="file" id="resume" name="resume" accept=".pdf">
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Account Information</legend>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"
+                   minlength="8" required>
+
+            <br><br>
+
+            <label for="confirm">Confirm Password:</label>
+            <input type="password" id="confirm" name="confirm"
+                   minlength="8" required>
+
+        </fieldset>
+
+        <br>
+
+        <label>
+            <input type="checkbox" name="terms" required>
+            I agree to the terms and conditions.
+        </label>
+
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <hr>
+
+    <p>Department of CSE | Parul University</p>
+
+</body>
+
+</html>
+
+
+
+
